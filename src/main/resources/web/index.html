@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CampusDesk</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="top"><div class="wrap nav"><a class="brand" href="#"><h1>Student Management System</h1></a><span class="tag">Student records and course tracker</span></div></header>
+<main class="wrap layout"><section class="intro"><p class="eyebrow"><h2>SIMPLE · LOCAL · ORGANIZED</h2>Keep your student information in one tidy place. Add entries, search the list, and remove old records.</p><div class="count"><strong id="count">0</strong><span>students listed</span></div></section>
+<section class="panel"><h2>Add Student</h2><form id="record-form">        <label>Full name<input name="full_name" type="text" required placeholder='Enter The Name'></label>
+        <label>Email<input name="email" type="email" required ></label>
+        <label>Course<input name="course" type="text" required placeholder='e.g. Computer Science'></label>
+        <label>Phone<input name="phone" type="tel"  ></label><button type="submit">Save Student</button><p id="message" role="status"></p></form></section>
+<section class="panel list"><div class="list-head"><h2>Students</h2><input id="search" placeholder="Search students…" aria-label="Search students"></div><div class="scroll"><table><thead><tr><th>Full name</th><th>Email</th><th>Course</th><th>Phone</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></section></main><script src="app.js"></script></body></html>
